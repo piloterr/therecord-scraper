@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [The Record Article API](#the-record-article-api) | `/v2/therecord/article` | 1 | Read one The Record story |
-| [The Record Search API](#the-record-search-api) | `/v2/therecord/search` | 1 | List The Record stories from the front page or a keyword. |
+| [The Record Article API](#the-record-article-api) | `/v2/therecord/article` | 100 | Read one The Record story |
+| [The Record Search API](#the-record-search-api) | `/v2/therecord/search` | 100 | List The Record stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one The Record story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/therecord/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/therecord/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -143,7 +143,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List The Record stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/therecord/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/therecord/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -294,7 +294,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/therecord/article` **1**, `/v2/therecord/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/therecord/article` **100**, `/v2/therecord/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the The Record API return?
 
